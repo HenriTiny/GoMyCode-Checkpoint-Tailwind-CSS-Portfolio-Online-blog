@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Blog Landing Page</title>
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-gray-50 text-gray-900">
+
+	<!-- Header Section -->
+	<header class="bg-yellow-600 text-white p-5 fixed w-full top-0 left-0 z-10">
+		<div class="container mx-auto flex justify-between items-center">
+			<div class="text-2xl font-bold">My Blog</div>
+			<nav>
+				<ul class="flex space-x-6">
+					<li><a href="#home" class="hover:text-gray-300">Home</a></li>
+					<li><a href="#categories" class="hover:text-gray-300">Categories</a></li>
+					<li><a href="#lastest" class="hover:text-gray-300">Lastest posts</a></li>
+					<li><a href="#contact" class="hover:text-gray-300">Contact</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<!-- Featured Posts Section -->
+	<section id="home" class="pt-40 pb-16 bg-gray-100">
+		<div class="container mx-auto text-center">
+			<h2 class="text-3xl font-bold mb-10">Featured Posts</h2>
+			<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+				<!-- Post 1 -->
+				<div class="bg-white rounded-lg shadow-lg overflow-hidden">
+					<img src="https://picsum.photos/id/894/500/300" alt="Lorem ipsum dolor"
+						class="w-full h-48 object-cover">
+					<div class="p-6">
+						<h3 class="text-xl font-semibold mb-2">Lorem ipsum dolor</h3>
+						<p class="text-gray-600 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+						<a href="#" class="text-yellow-600 hover:text-yellow-800">Read More</a>
+					</div>
+				</div>
+				<!-- Post 2 -->
+				<div class="bg-white rounded-lg shadow-lg overflow-hidden">
+					<img src="https://picsum.photos/id/94/500/300" alt="Sed ut perspiciatis"
+						class="w-full h-48 object-cover">
+					<div class="p-6">
+						<h3 class="text-xl font-semibold mb-2">Sed ut perspiciatis</h3>
+						<p class="text-gray-600 mb-4">Sed ut perspiciatis unde omnis iste natus error sit voluptatem.
+						</p>
+						<a href="#" class="text-yellow-600 hover:text-yellow-800">Read More</a>
+					</div>
+				</div>
+				<!-- Post 3 -->
+				<div class="bg-white rounded-lg shadow-lg overflow-hidden">
+					<img src="https://picsum.photos/id/84/500/300" alt="Quis autem vel"
+						class="w-full h-48 object-cover">
+					<div class="p-6">
+						<h3 class="text-xl font-semibold mb-2">Quis autem vel</h3>
+						<p class="text-gray-600 mb-4">Quis autem vel eum iure reprehenderit qui in ea voluptate velit
+							esse.</p>
+						<a href="#" class="text-yellow-600 hover:text-yellow-800">Read More</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Categories Section -->
+	<section id="categories" class="py-10 bg-white">
+		<div class="container mx-auto text-center pb-6">
+			<h2 class="text-3xl font-bold mb-6">Categories</h2>
+			<div class="flex justify-center space-x-6 text-2xl font-bold">
+				<span class="bg-red-50 text-red-700 px-6 py-2 rounded-full ">Tech</span>
+				<span class="bg-yellow-50 text-yellow-800 px-6 py-2 rounded-full">Lifestyle</span>
+				<span class="bg-green-50 text-green-700 px-6 py-2 rounded-full">Health</span>
+				<span class="bg-blue-50 text-blue-700 px-6 py-2 rounded-full">Business</span>
+			</div>
+		</div>
+	</section>
+
+	<!-- Recent Posts Section -->
+	<section id="lastest" class="py-16 bg-gray-100">
+		<div class="container mx-auto">
+			<h2 class="text-3xl font-bold text-center mb-10">Recent Posts</h2>
+			<div class="grid grid-cols-2 gap-10">
+				<div class="space-y-6">
+					<!-- Post 1 -->
+					<div class="border-b pb-4">
+						<h3 class="text-xl font-semibold"><a href="#">Deserunt proident Excepteur</a></h3>
+						<p class="text-gray-600">Published on September 20, 2025</p>
+					</div>
+					<!-- Post 2 -->
+					<div class="border-b pb-4">
+						<h3 class="text-xl font-semibold"><a href="#">Mollit anim id est laborum</a></h3>
+						<p class="text-gray-600">Published on September 18, 2025</p>
+					</div>
+					<!-- Post 3 -->
+					<div class="border-b pb-4">
+						<h3 class="text-xl font-semibold"><a href="#">Qui officia deserunt</a></h3>
+						<p class="text-gray-600">Published on September 15, 2025</p>
+					</div>
+				</div>
+				<div class="space-y-6">
+					<!-- Post 1 -->
+					<div class="border-b pb-4">
+						<h3 class="text-xl font-semibold"><a href="#">Sunt in culpa</a></h3>
+						<p class="text-gray-600">Published on September 12, 2025</p>
+					</div>
+					<!-- Post 2 -->
+					<div class="border-b pb-4">
+						<h3 class="text-xl font-semibold"><a href="#">Cupidatat non proident</a></h3>
+						<p class="text-gray-600">Published on September 7, 2025</p>
+					</div>
+					<!-- Post 3 -->
+					<div class="border-b pb-4">
+						<h3 class="text-xl font-semibold"><a href="#">Excepteur sint occaecat</a></h3>
+						<p class="text-gray-600">Published on September 3, 2025</p>
+					</div>
+				</div>
+			</div>
+
+		</div>
+	</section>
+
+	<!-- Newsletter Section -->
+	<section class="py-10 bg-yellow-600 text-white">
+		<div class="container mx-auto text-center">
+			<h2 class="text-3xl font-bold mb-6">Subscribe to Our Newsletter</h2>
+			<form class="flex justify-center space-x-4">
+				<input type="email" placeholder="Your Email" class="p-3 rounded-lg w-1/2 text-gray-900" />
+				<button type="submit"
+					class="bg-white text-yellow-600 px-6 py-3 rounded-lg hover:bg-gray-200">Subscribe</button>
+			</form>
+		</div>
+	</section>
+
+	<!-- Footer Section -->
+	<footer class="bg-gray-800 text-white py-8">
+		<div class="container mx-auto flex justify-between items-center">
+			<div>&copy; 2025 My Blog</div>
+			<div class="flex space-x-4">
+				<a href="#" title="Facebook" class="text-white hover:text-gray-400">
+					<svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+						xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+						viewBox="0 0 24 24">
+						<path fill-rule="evenodd"
+							d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z"
+							clip-rule="evenodd" />
+					</svg>
+
+				</a>
+				<a href="#" title="X-Twitter" class="text-white hover:text-gray-400">
+					<svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+						xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+						viewBox="0 0 24 24">
+						<path
+							d="M13.795 10.533 20.68 2h-3.073l-5.255 6.517L7.69 2H1l7.806 10.91L1.47 22h3.074l5.705-7.07L15.31 22H22l-8.205-11.467Zm-2.38 2.95L9.97 11.464 4.36 3.627h2.31l4.528 6.317 1.443 2.02 6.018 8.409h-2.31l-4.934-6.89Z" />
+					</svg>
+
+				</a>
+				<a href="#" title="instagram" class="text-white hover:text-gray-400">
+					<svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+						xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+						<path fill="currentColor" fill-rule="evenodd"
+							d="M3 8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8Zm5-3a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3H8Zm7.597 2.214a1 1 0 0 1 1-1h.01a1 1 0 1 1 0 2h-.01a1 1 0 0 1-1-1ZM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm-5 3a5 5 0 1 1 10 0 5 5 0 0 1-10 0Z"
+							clip-rule="evenodd" />
+					</svg>
+
+				</a>
+			</div>
+		</div>
+	</footer>
+
+</body>
+
+</html>

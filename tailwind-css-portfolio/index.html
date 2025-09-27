@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>My Portfolio</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+		rel="stylesheet">
+	<!-- Tailwind CSS CDN -->
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+	<!-- Navigation Bar -->
+	<header class="bg-gray-800 fixed w-full top-0 left-0 z-10">
+		<div class="container mx-auto px-4 flex justify-between items-center h-16">
+			<!-- Nom à gauche -->
+			<div class="text-white text-2xl font-semibold">Henri ISSOUFOU</div>
+
+			<!-- Bouton hamburger -->
+			<button id="menu-toggle" class="text-white md:hidden focus:outline-none">
+				<!-- Icône hamburger -->
+				<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+					xmlns="http://www.w3.org/2000/svg">
+					<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+					</path>
+				</svg>
+			</button>
+
+			<!-- Menu -->
+			<nav class="hidden md:flex">
+				<ul id="nav-menu"
+					class="flex space-x-6 text-white text-lg uppercase bg-gray-800 md:bg-transparent absolute md:static top-16 left-0 w-full md:w-auto px-4 md:px-0 py-4 md:py-0 flex-col md:flex-row">
+					<li><a href="#home" class="block px-4 py-2 hover:bg-gray-700 rounded">Home</a></li>
+					<li><a href="#about" class="block px-4 py-2 hover:bg-gray-700 rounded">About</a></li>
+					<li><a href="#skills" class="block px-4 py-2 hover:bg-gray-700 rounded">Skills</a></li-->
+					<li><a href="#projects" class="block px-4 py-2 hover:bg-gray-700 rounded">Projects</a></li>
+					<li><a href="#contact" class="block px-4 py-2 hover:bg-gray-700 rounded">Contact</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+
+
+
+	<!-- Home Section -->
+	<section id="home" class="h-screen relative">
+		<img src="assets/img/me.jpg" alt="me" class="w-full h-full object-cover object-[0_10%]">
+		<div class="absolute inset-0 flex items-center justify-center text-center text-white bg-black bg-opacity-40">
+			<div>
+				<div class="text-xl mb-4">Welcome, I'm</div>
+				<h1 class="text-4xl font-semibold mb-6">Henri ISSOUFOU</h1>
+				<div class="text-xl">Web developer - Mobile developer - API integrator</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- About Section -->
+	<section id="about" class="bg-gray-800 text-white py-12">
+		<div class="container mx-auto px-4">
+			<div class="flex gap-8">
+				<div class="w-1/3">
+					<img src="assets/img/about-me.jpg" alt="me" class="rounded-full w-full h-auto" />
+				</div>
+				<div class="w-2/3">
+					<h2 class="text-3xl font-semibold mb-12">About Me</h2>
+					<p class="text-lg mb-4">Passionate about the world of web development with more than 9 years of
+						experience...</p>
+					<p class="text-lg mb-4">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+						tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+						exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+						reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
+						occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+					</p>
+					<p class="text-lg mb-4">Explicabo alias nobis tempore eaque vel, possimus esse tempora accusantium
+						corrupti. Qui!</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Skills Section -->
+	<section id="skills" class="bg-white py-16">
+		<div class="container mx-auto px-4">
+			<h2 class="text-3xl font-semibold text-center mb-12">Mes Compétences</h2>
+
+			<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+				<!-- Frontend -->
+				<div>
+					<h3 class="text-xl font-semibold mb-4 text-gray-800">Frontend</h3>
+					<ul class="space-y-2 text-gray-600">
+						<li>
+							<span class="font-medium">HTML5</span>
+							<div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+								<div class="bg-blue-600 h-2.5 rounded-full" style="width: 100%"></div>
+							</div>
+						</li>
+
+						<li>
+							<span class="font-medium">CSS3 / Tailwind CSS / Bootstrap</span>
+							<div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+								<div class="bg-blue-600 h-2.5 rounded-full" style="width: 80%"></div>
+							</div>
+						</li>
+						<li>
+							<span class="font-medium">JavaScript / ES6+</span>
+							<div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+								<div class="bg-blue-600 h-2.5 rounded-full" style="width: 75%"></div>
+							</div>
+						</li>
+						<li>
+							<span class="font-medium">React.js / Vue.js</span>
+							<div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+								<div class="bg-blue-600 h-2.5 rounded-full" style="width: 50%"></div>
+							</div>
+						</li>
+					</ul>
+				</div>
+
+				<!-- Backend -->
+				<div>
+					<h3 class="text-xl font-semibold mb-4 text-gray-800">Backend</h3>
+					<ul class="space-y-2 text-gray-600">
+						<li><span class="font-medium">Node.js / Express</span>
+							<div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+								<div class="bg-blue-600 h-2.5 rounded-full" style="width: 50%"></div>
+							</div>
+						</li>
+						<li><span class="font-medium">PHP / Laravel</span>
+							<div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+								<div class="bg-blue-600 h-2.5 rounded-full" style="width: 80%"></div>
+							</div>
+						</li>
+						<li><span class="font-medium">Python / Django</span>
+							<div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+								<div class="bg-blue-600 h-2.5 rounded-full" style="width: 50%"></div>
+							</div>
+						</li>
+						<li><span class="font-medium">REST API / GraphQL</span>
+							<div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+								<div class="bg-blue-600 h-2.5 rounded-full" style="width: 85%"></div>
+							</div>
+						</li>
+					</ul>
+				</div>
+
+				<!-- others tools -->
+				<div>
+					<h3 class="text-xl font-semibold mb-4 text-gray-800">Tools & others</h3>
+					<ul class="space-y-2 text-gray-600">
+						<li><span class="font-medium">Git / GitHub</span>
+							<div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+								<div class="bg-blue-600 h-2.5 rounded-full" style="width: 75%"></div>
+							</div>
+						</li>
+						<li><span class="font-medium">Docker / CI/CD (GitHub Actions)</span>
+							<div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+								<div class="bg-blue-600 h-2.5 rounded-full" style="width: 35%"></div>
+							</div>
+						</li>
+						<li><span class="font-medium">PostgreSQL / MySQL / MongoDB</span>
+							<div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+								<div class="bg-blue-600 h-2.5 rounded-full" style="width: 85%"></div>
+							</div>
+						</li>
+						<li><span class="font-medium">Agile / Scrum</span>
+							<div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+								<div class="bg-blue-600 h-2.5 rounded-full" style="width: 10%"></div>
+							</div>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+	<!-- Pojects Section -->
+	<section id="projects" class="py-12 bg-gray-100">
+		<h2 class="text-3xl font-semibold text-center mb-12">My Work</h2>
+		<div class="container mx-auto px-4">
+			<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+				<div class="rounded-lg bg-white">
+					<img src="assets/img/avocats.jpg" alt="" class="flex w-full h-60 object-cover object-top mb-4">
+					<h3 class="text-xl my-2 px-4">Avocats Houda</h3>
+					<p class="p-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem unde a cum dolorum
+						harum neque, veniam quia ullam perferendis.</p>
+				</div>
+				<div class="rounded-lg bg-white">
+					<img src="assets/img/didier.jpg" alt="" class="flex w-full h-60 object-cover object-top mb-4">
+					<h3 class="text-xl my-2 px-4">Didier Anguete</h3>
+					<p class="p-4">Quaerat expedita cupiditate recusandae laboriosam molestiae eos id! Ea, impedit nam!
+					</p>
+				</div>
+				<div class="rounded-lg bg-white">
+					<img src="assets/img/boa.jpg" alt="" class="flex w-full h-60 object-cover object-top mb-4">
+					<h3 class="text-xl my-2 px-4">BOAKAM</h3>
+					<p class="p-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem unde a cum dolorum
+						harum neque, veniam quia ullam perferendis.</p>
+				</div>
+			</div>
+			<div class="text-center mt-8">
+				<a href="#" class="text-lg border-2 border-gray-800 px-6 py-2 rounded-md hover:bg-gray-200">See more</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- Contact Section -->
+	<section id="contact" class="py-16 bg-gray-800 text-white">
+		<div class="container mx-auto px-4">
+			<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+				<!-- left Column (Informations) -->
+				<div>
+					<h2 class="text-3xl font-semibold mb-6">Contact</h2>
+					<p class="text-lg mb-10">I'm open for any suggestion or just to have a chat</p>
+
+					<div class="flex items-center mb-10 gap-4">
+						<svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+							xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 18 20">
+							<path
+								d="M16 0H4a2 2 0 0 0-2 2v1H1a1 1 0 0 0 0 2h1v2H1a1 1 0 0 0 0 2h1v2H1a1 1 0 0 0 0 2h1v2H1a1 1 0 0 0 0 2h1v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2Zm-5.5 4.5a3 3 0 1 1 0 6 3 3 0 0 1 0-6ZM13.929 17H7.071a.5.5 0 0 1-.5-.5 3.935 3.935 0 1 1 7.858 0 .5.5 0 0 1-.5.5Z" />
+						</svg>
+						<p>Address: 21 Jump Street, New York, USA</p>
+					</div>
+
+					<div class="flex items-center mb-10 gap-4">
+						<svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+							xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 22 19">
+							<path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+								d="M19.287 5H15m3.852 3H15m3.384 3H15m-9.47-.764h-.972A14.755 14.755 0 0 1 4.445 8c-.019-.747.019-1.494.113-2.236h.972a.95.95 0 0 0 .946-.856l.188-1.877a.951.951 0 0 0-.946-1.046H3.791a1.127 1.127 0 0 0-1.067.75A16.11 16.11 0 0 0 2 8a16.737 16.737 0 0 0 .743 5.242c.154.463 1.255.773 1.743.773h1.232a.95.95 0 0 0 .946-1.046l-.188-1.877a.95.95 0 0 0-.946-.856ZM19.063 2H10v12h8.273l1.716-10.847A.981.981 0 0 0 19.063 2ZM20 18H9v-2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v2Z">
+							</path>
+						</svg>
+						<p>Phone: +123 2355 98</p>
+					</div>
+
+					<div class="flex items-center mb-10 gap-4">
+						<svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+							xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 18">
+							<path
+								d="M18 0H2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3.546l3.2 3.659a1 1 0 0 0 1.506 0L13.454 14H18a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2Zm-8 10H5a1 1 0 0 1 0-2h5a1 1 0 1 1 0 2Zm5-4H5a1 1 0 0 1 0-2h10a1 1 0 1 1 0 2Z">
+							</path>
+						</svg>
+						<p>Email: info@yoursite.com</p>
+					</div>
+
+					<div class="flex items-center mb-10 gap-4">
+						<svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true"
+							xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 22 21">
+							<path stroke="currentColor" stroke-linecap="round" stroke-width="2"
+								d="M7.24 7.194a24.16 24.16 0 0 1 3.72-3.062m0 0c3.443-2.277 6.732-2.969 8.24-1.46 2.054 2.053.03 7.407-4.522 11.959-4.552 4.551-9.906 6.576-11.96 4.522C1.223 17.658 1.89 14.412 4.121 11m6.838-6.868c-3.443-2.277-6.732-2.969-8.24-1.46-2.054 2.053-.03 7.407 4.522 11.959m3.718-10.499a24.16 24.16 0 0 1 3.719 3.062M17.798 11c2.23 3.412 2.898 6.658 1.402 8.153-1.502 1.503-4.771.822-8.2-1.433m1-6.808a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z">
+							</path>
+						</svg>
+						<p>Website: www.yoursite.com</p>
+					</div>
+				</div>
+
+				<!-- Right Column (contact Form) -->
+				<div class="bg-white p-8 rounded-lg shadow-lg">
+					<h3 class="text-2xl font-semibold mb-6 text-gray-800">Get in touch</h3>
+
+					<form action="#" method="POST">
+						<div class="mb-4">
+							<label for="name" class="block text-gray-700 font-semibold mb-2">Full Name</label>
+							<input type="text" id="name" name="name"
+								class="w-full p-3 border border-gray-300 rounded-lg" placeholder="Your Name">
+						</div>
+
+						<div class="mb-4">
+							<label for="email" class="block text-gray-700 font-semibold mb-2">Email Address</label>
+							<input type="email" id="email" name="email"
+								class="w-full p-3 border border-gray-300 rounded-lg" placeholder="Your Email">
+						</div>
+
+						<div class="mb-4">
+							<label for="message" class="block text-gray-700 font-semibold mb-2">Message</label>
+							<textarea id="message" name="message" class="w-full p-3 border border-gray-300 rounded-lg"
+								rows="4" placeholder="Your Message"></textarea>
+						</div>
+
+						<button type="submit"
+							class="w-full bg-gray-800 text-white py-3 rounded-lg hover:bg-gray-600 transition">Send
+							Message</button>
+					</form>
+				</div>
+
+			</div>
+		</div>
+	</section>
+
+
+
+	<!-- Footer -->
+	<footer class="bg-gray-800 text-white py-6 text-center">
+		<p>&copy; 2025 Henri Issoufou | <a href="https://twitter.com/henritiny" target="_blank"
+				class="hover:underline">Twitter</a> | <a href="https://github.com/HenriTiny" target="_blank"
+				class="hover:underline">GitHub</a></p>
+	</footer>
+
+</body>
+
+</html>
